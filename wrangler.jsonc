@@ -8,9 +8,9 @@
     "run_worker_first": ["/api/*"]
   },
   "kv_namespaces": [
-    { "binding": "IG_KV", "id": "PASTE_YOUR_KV_NAMESPACE_ID_HERE" }
+    { "binding": "IG_KV", "id": "9dd02e696e2b4a2f8838f727a312c1f3" }
   ],
   "vars": {
-    "IG_USER_ID": "PASTE_YOUR_INSTAGRAM_ACCOUNT_ID_HERE"
+    "IG_USER_ID": "17841477735588109"
   }
 }
